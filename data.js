@@ -38,7 +38,6 @@ globalThis.ME = {
   webText: "Real websites I built. Click any preview to open the live site.",
   // ملاحظة: إذا وضعت link فقط تظهر واجهة الموقع الحية تلقائياً. وإذا أردت صورة بدلها ضع img: "img/site.webp"
   web: [
-   const projects = [
     {
         title: "Le Food’Éric",
         tag: "Restaurant",
@@ -79,7 +78,7 @@ globalThis.ME = {
         cover: ["#7c5cff", "#ff4fd8"],
         icon: "📱"
     }
-];    // لإضافة موقع جديد: انسخ سطراً كاملاً من الأعلى والصقه هنا (بعد فاصلة) وغيّر title / desc / link
+       // لإضافة موقع جديد: انسخ سطراً كاملاً من الأعلى والصقه هنا (بعد فاصلة) وغيّر title / desc / link
   ],
 
   /* ---- Video: src = video file (plays on the page) OR link = YouTube/Drive/Instagram URL (opens on click). thumb = cover image. ---- */
