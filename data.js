@@ -38,10 +38,48 @@ globalThis.ME = {
   webText: "Real websites I built. Click any preview to open the live site.",
   // ملاحظة: إذا وضعت link فقط تظهر واجهة الموقع الحية تلقائياً. وإذا أردت صورة بدلها ضع img: "img/site.webp"
   web: [
-    { title: "Le Food’Éric", tag: "Restaurant", desc: "Pizza truck website with a mobile-first menu and ordering by call, SMS or Telegram.", stack: ["HTML", "CSS", "JavaScript"], img: "", link: "https://abdorahim41.github.io/food-eric/", cover: ["#f2d78f", "#b3362b"], icon: "🍕" },
-    { title: "Fish ’n’ Chip", tag: "Restaurant", desc: "Fish & chips restaurant website with a clean menu and fast ordering.", stack: ["HTML", "CSS", "JavaScript"], img: "", link: "https://abdorahim41.github.io/fish-n-chip/", cover: ["#00e5ff", "#263a4d"], icon: "🍟" },
-    { title: "Case Phone", tag: "Online store", desc: "Online store for phone cases and accessories, with cash on delivery and orders via Telegram.", stack: ["HTML", "CSS", "JavaScript"], img: "", link: "https://abdorahim41.github.io/case_phone/", cover: ["#7c5cff", "#ff4fd8"], icon: "📱" }
-    // لإضافة موقع جديد: انسخ سطراً كاملاً من الأعلى والصقه هنا (بعد فاصلة) وغيّر title / desc / link
+   const projects = [
+    {
+        title: "Le Food’Éric",
+        tag: "Restaurant",
+        desc: "Pizza truck website with a mobile-first menu and ordering by call, SMS or Telegram.",
+        stack: ["HTML", "CSS", "JavaScript"],
+        img: "",
+        link: "https://abdorahim41.github.io/food-eric/",
+        cover: ["#f2d78f", "#b3362b"],
+        icon: "🍕"
+    },
+    {
+        title: "Fish ’n’ Chip",
+        tag: "Restaurant",
+        desc: "Fish & chips restaurant website with a clean menu and fast ordering.",
+        stack: ["HTML", "CSS", "JavaScript"],
+        img: "",
+        link: "https://abdorahim41.github.io/fish-n-chip/",
+        cover: ["#00e5ff", "#263a4d"],
+        icon: "🍟"
+    },
+    {
+        title: "Armenian Garden",
+        tag: "Restaurant",
+        desc: "Armenian restaurant website featuring its menu, food photography, location and contact information.",
+        stack: ["HTML", "CSS", "JavaScript"],
+        img: "",
+        link: "https://abdorahim41.github.io/armeniangarden/index.html",
+        cover: ["#c94b3c", "#3b2525"],
+        icon: "🍽️"
+    },
+    {
+        title: "Case Phone",
+        tag: "Online store",
+        desc: "Online store for phone cases and accessories, with cash on delivery and orders via Telegram.",
+        stack: ["HTML", "CSS", "JavaScript"],
+        img: "",
+        link: "https://abdorahim41.github.io/case_phone/",
+        cover: ["#7c5cff", "#ff4fd8"],
+        icon: "📱"
+    }
+];    // لإضافة موقع جديد: انسخ سطراً كاملاً من الأعلى والصقه هنا (بعد فاصلة) وغيّر title / desc / link
   ],
 
   /* ---- Video: src = video file (plays on the page) OR link = YouTube/Drive/Instagram URL (opens on click). thumb = cover image. ---- */
@@ -52,7 +90,7 @@ globalThis.ME = {
   //  link  = رابط يوتيوب/انستغرام/درايف (يفتح عند الضغط). رابط يوتيوب يأخذ الصورة المصغرة تلقائياً
   //  thumb = صورة الغلاف (اختيارية)
   video: [
-    { title: "Video title", tag: "Reel", desc: "What you edited: cuts, subtitles, sound, effects.", thumb: "", src: "", link: "", cover: ["#ff4fd8", "#ff9a3c"] },
+   // { title: "Video title", tag: "Reel", desc: "What you edited: cuts, subtitles, sound, effects.", thumb: "", src: "", link: "", cover: ["#ff4fd8", "#ff9a3c"] },
    // { title: "Video title", tag: "YouTube", desc: "What you edited: cuts, subtitles, sound, effects.", thumb: "", src: "", link: "", cover: ["#7c5cff", "#ff4fd8"] },
     //{ title: "Video title", tag: "Ad", desc: "What you edited: cuts, subtitles, sound, effects.", thumb: "", src: "", link: "", cover: ["#00e5ff", "#7c5cff"] }
   ],
@@ -63,7 +101,7 @@ globalThis.ME = {
   //  img   = مسار الصورة داخل مجلد img، مثال: "img/logo1.webp" (فارغ = مربع ملوّن مؤقت)
   designText: "Logos, posters, social media posts and more. Tap an image to enlarge it.",
   design: [
-    { title: "Logo design", tag: "Logo", img: "", cover: ["#7c5cff", "#00e5ff"], icon: "✦" },
+   // { title: "Logo design", tag: "Logo", img: "", cover: ["#7c5cff", "#00e5ff"], icon: "✦" },
    // { title: "Social media post", tag: "Social", img: "", cover: ["#ff4fd8", "#ff9a3c"], icon: "📱" },
    // { title: "Poster", tag: "Poster", img: "", cover: ["#2dd4a0", "#0b3d5c"], icon: "🖼️" },
     //{ title: "Thumbnail", tag: "Social", img: "", cover: ["#ff9a3c", "#b3362b"], icon: "▶" },
