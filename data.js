@@ -90,7 +90,7 @@ globalThis.ME = {
   //  link  = رابط يوتيوب/انستغرام/درايف (يفتح عند الضغط). رابط يوتيوب يأخذ الصورة المصغرة تلقائياً
   //  thumb = صورة الغلاف (اختيارية)
   video: [
-   // { title: "Video title", tag: "Reel", desc: "What you edited: cuts, subtitles, sound, effects.", thumb: "", src: "", link: "", cover: ["#ff4fd8", "#ff9a3c"] },
+    { title: "Video title", tag: "Reel", desc: "What you edited: cuts, subtitles, sound, effects.", thumb: "", src: "", link: "", cover: ["#ff4fd8", "#ff9a3c"] },
    // { title: "Video title", tag: "YouTube", desc: "What you edited: cuts, subtitles, sound, effects.", thumb: "", src: "", link: "", cover: ["#7c5cff", "#ff4fd8"] },
     //{ title: "Video title", tag: "Ad", desc: "What you edited: cuts, subtitles, sound, effects.", thumb: "", src: "", link: "", cover: ["#00e5ff", "#7c5cff"] }
   ],
@@ -101,7 +101,7 @@ globalThis.ME = {
   //  img   = مسار الصورة داخل مجلد img، مثال: "img/logo1.webp" (فارغ = مربع ملوّن مؤقت)
   designText: "Logos, posters, social media posts and more. Tap an image to enlarge it.",
   design: [
-   // { title: "Logo design", tag: "Logo", img: "", cover: ["#7c5cff", "#00e5ff"], icon: "✦" },
+    { title: "Logo design", tag: "Logo", img: "", cover: ["#7c5cff", "#00e5ff"], icon: "✦" },
    // { title: "Social media post", tag: "Social", img: "", cover: ["#ff4fd8", "#ff9a3c"], icon: "📱" },
    // { title: "Poster", tag: "Poster", img: "", cover: ["#2dd4a0", "#0b3d5c"], icon: "🖼️" },
     //{ title: "Thumbnail", tag: "Social", img: "", cover: ["#ff9a3c", "#b3362b"], icon: "▶" },
