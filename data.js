@@ -39,6 +39,16 @@ globalThis.ME = {
   // ملاحظة: إذا وضعت link فقط تظهر واجهة الموقع الحية تلقائياً. وإذا أردت صورة بدلها ضع img: "img/site.webp"
   web: [
     {
+    title: "Kallangur Fish & Chips",
+    tag: "Restaurant",
+    desc: "Modern fish and chips restaurant website featuring interactive food displays, menu highlights and easy online ordering.",
+    stack: ["HTML", "CSS", "JavaScript"],
+    img: "",
+    link: "https://abdorahim41.github.io/kallangur-fish-and-chips/",
+    cover: ["#00b8d9", "#172d42"],
+    icon: "🍟"
+    },
+    {
         title: "Le Food’Éric",
         tag: "Restaurant",
         desc: "Pizza truck website with a mobile-first menu and ordering by call, SMS or Telegram.",
