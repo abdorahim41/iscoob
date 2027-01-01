@@ -1,5 +1,5 @@
 :root{--bg:#07070a;--fg:#f1eee8;--mut:#8d8c96;--line:#ffffff22;--a:#36f0ff;--a2:#7c5cff;--l1:#f1eee8;--l2:#36f0ff;--l3:#7c5cff;--card:#ffffff0b;--nav:#07070acc;--ease:cubic-bezier(.2,.8,.2,1);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f1ede4;--fg:#101014;--mut:#6a6972;--line:#10101426;--a:#0a8c9c;--a2:#6a4cf0;--l1:#101014;--l2:#0a8c9c;--l3:#6a4cf0;--card:#1010140a;--nav:#f1ede4cc;color-scheme:light}}
+
 :root[data-theme="light"]{--bg:#f1ede4;--fg:#101014;--mut:#6a6972;--line:#10101426;--a:#0a8c9c;--a2:#6a4cf0;--l1:#101014;--l2:#0a8c9c;--l3:#6a4cf0;--card:#1010140a;--nav:#f1ede4cc;color-scheme:light}
 :root[data-theme="dark"]{--bg:#07070a;--fg:#f1eee8;--mut:#8d8c96;--line:#ffffff22;--a:#36f0ff;--a2:#7c5cff;--l1:#f1eee8;--l2:#36f0ff;--l3:#7c5cff;--card:#ffffff0b;--nav:#07070acc;color-scheme:dark}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -124,3 +124,14 @@ footer{text-align:center;color:var(--mut);font-size:14px;padding:30px 5% 50px;bo
 .shot.live iframe{position:absolute;left:0;top:0;width:1280px;height:800px;border:0;transform-origin:0 0;background:#fff;pointer-events:none}
 .shot .cover{position:absolute;inset:0;z-index:3;cursor:pointer}
 .shot.live::before{content:"";position:absolute;inset:0;z-index:0}
+
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px;max-width:900px}
+.plan{display:flex;flex-direction:column;gap:18px;padding:clamp(24px,4vw,40px);border:1px solid var(--line);border-radius:24px;background:var(--card)}
+.plan.best{border:2px solid var(--a)}
+.plan h3{font-size:22px}
+.plan>b{font:400 clamp(64px,9vw,104px)/1 Anton,sans-serif;color:var(--a)}
+.plan ul{list-style:none;padding:0;color:var(--mut);flex:1}
+.plan li{padding:8px 0;border-bottom:1px solid var(--line)}
+.skills{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:12px}
+.skills li{padding:12px 24px;border:1px solid var(--line);border-radius:40px;font-weight:700;font-size:18px}
+.show[hidden]{display:none}
